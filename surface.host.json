@@ -5,6 +5,11 @@
   "role": "proof",
   "title": "VERIFRAX Proof",
   "description": "Proof publication surface for the VERIFRAX public perimeter. This surface publishes proof only. It does not determine verification truth, issue authority, execute governed actions, or accept intake.",
+  "entry": {
+    "headline": "Read what a proof says.",
+    "promise": "Open any VERIFRAX proof and see which file it names, its fingerprint, who signed it and when. The proof stays on your device. One step takes it to the verifier.",
+    "audience": "For anyone who has been handed a proof and wants to know what it claims."
+  },
   "deployMode": "static-root",
   "adjacentHosts": {
     "Root": "https://www.verifrax.net",
